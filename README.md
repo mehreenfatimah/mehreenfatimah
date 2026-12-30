@@ -1,9 +1,8 @@
 
 # Hi, I'm Mehreen Fatima
-
+Bioinformatics graduate working across computational biology, machine learning, and software development.
 > Biology, code, and the quiet joy of a pipeline that finally runs.
 
-Bioinformatics graduate working across computational biology, machine learning, and software development.
 
 ---
 
