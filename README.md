@@ -12,6 +12,15 @@ A bilingual local-services marketplace for Pakistan built with Next.js and TypeS
 ### End-to-End Genomic Variant Calling Workflow
 A reproducible bioinformatics workflow using public sequencing data for quality control, alignment, variant calling, filtering, and analysis.
 
+### Variant Pathogenicity Classifier
+A supervised machine-learning classifier predicting whether a human genetic variant
+is benign or pathogenic, trained on real labeled ClinVar data (~4.5M GRCh37 records).
+Compares logistic regression and random forest under heavy class imbalance, evaluated
+on precision/recall/F1/ROC-AUC/PR-AUC rather than accuracy alone, with a documented
+analysis of feature leakage and model limitations.
+
+Repo: https://github.com/mehreenfatimah/Variant-Pathogenicity-Classifier
+
 ### HELIX — DNA/RNA Sequence Translator
 A Python/Flask bioinformatics tool for nucleotide sequence validation, six-frame translation, reverse-complement analysis, ORF detection, and FASTA handling.
 
@@ -39,13 +48,15 @@ FastAPI-based machine learning prototype for classifying fever-related condition
 - Git / GitHub
 - Basic Web Development
 - Software Development
+- Docker
 
 ### Data & Computational Biology
 - Bioinformatics
 - Computational Biology
 - Biological Data Analysis
 - Data Analysis
-- Jupyter Notebook
+- Machine Learning
+- Model Evaluation
 
 ## Currently Working On
 
